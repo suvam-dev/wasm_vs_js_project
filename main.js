@@ -32,11 +32,8 @@ function sumJS(n) {
 async function runTests() {
     document.getElementById("output").textContent = "Running baseline tests...\n";
     await loadWasm();
-
-
-    let n = 100000000;
+    let n = 100_000_000;
     let iter = 5000;
-
     let t1 = performance.now();
     sumJS(n);
     let t2 = performance.now();
