@@ -1,22 +1,29 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <title>JS vs WASM Benchmark</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS vs WASM Benchmark | Premium Mode</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
 </head>
-<!-- <script src="https://cdn.tailwindcss.com"></script> -->
+<body>
+    <div class="nav">
+        <a href="index.html" class="nav-link active">Styled Mode</a>
+        <a href="simple.html" class="nav-link">Simple Mode</a>
+    </div>
 
-<body class="flex items-center justify-center h-screen">
-  <div class="bg-gray-300 mx-auto mt max-w-[750px] p-4 rounded">
-    <h1 class="text-2xl font-bold mb-4 text-blue-700">JS vs WASM Benchmark</h1>
-    <!-- <div class="p-1 my-3 ">
-      <input type="number" id="input" placeholder="Enter a number">
-      <input type="number" id="input" placeholder="Enter a number">
-    </div> -->
-    <button onclick="runTests()" class="bg-blue-500 text-white px-4 py-2 rounded">Run Tests</button>
-    <pre id="output" class="bg-gray-200 p-4 rounded min-h-[200px] mt-4"></pre>
-  </div>
-  <script src="main.js"></script>
+    <div class="container overflow-hidden">
+        <h1>Performance Benchmark</h1>
+        <p class="description">Comparing JavaScript performance against natively compiled WebAssembly (WASM) for computational-heavy tasks.</p>
+        
+        <button id="run-btn" onclick="runTests()">Run Benchmark Suite</button>
+
+        <pre id="output">System ready. Click the button above to begin.</pre>
+    </div>
+
+    <script src="main.js"></script>
 </body>
-
 </html>
