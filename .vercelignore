@@ -1,0 +1,7 @@
+emsdk/
+.git/
+Presentation.md
+*.cpp
+*.wat
+build.sh
+.vscode/
