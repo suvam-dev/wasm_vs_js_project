@@ -1,7 +1,7 @@
 let wasm;
 
 async function loadWasm() {
-    const response = await fetch("module.wasm");
+    const response = await fetch("wasm/module.wasm");
     const buffer = await response.arrayBuffer();
     const result = await WebAssembly.instantiate(buffer);
     wasm = result.instance.exports;

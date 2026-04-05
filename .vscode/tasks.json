@@ -4,7 +4,7 @@
         {
             "label": "Build WASM",
             "type": "shell",
-            "command": "source ./emsdk/emsdk_env.sh && ./build.sh",
+            "command": "./build.sh",
             "group": {
                 "kind": "build",
                 "isDefault": true
