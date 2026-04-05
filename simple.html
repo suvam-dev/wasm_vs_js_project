@@ -1,4 +1,24 @@
-<a href="index.html">Benchmark</a> | <a href="pdf_viewer.html">PDF Viewer</a> | <a href="simple.html"><b>Simple Mode</b></a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS vs WASM Benchmark | Simple Mode</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; padding-top: 80px; text-align: center; }
+        .navbar { position: fixed; top: 0; left: 0; width: 100%; height: 60px; background: white; display: flex; align-items: center; justify-content: center; gap: 2rem; border-bottom: 1px solid #eee; }
+        .navbar-link { color: #555; text-decoration: none; font-weight: bold; }
+        .navbar-link.active { color: blue; }
+        pre { background: #f0f0f0; padding: 20px; margin: 20px auto; max-width: 800px; text-align: left; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="navbar-link">Benchmark</a>
+        <a href="pdf_viewer.html" class="navbar-link">PDF Viewer</a>
+        <a href="simple.html" class="navbar-link active">Simple Mode</a>
+    </nav>
+
 <hr>
 <h1>JS vs WASM Benchmark</h1>
 <button onclick="runTests()">Run Benchmark</button>

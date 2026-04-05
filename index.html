@@ -10,13 +10,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="nav">
-        <a href="index.html" class="nav-link active">Benchmark</a>
-        <a href="pdf_viewer.html" class="nav-link">PDF Viewer</a>
-        <a href="simple.html" class="nav-link">Simple Mode</a>
-    </div>
+    <nav class="navbar">
+        <a href="index.html" class="navbar-link active">Benchmark</a>
+        <a href="pdf_viewer.html" class="navbar-link">PDF Viewer</a>
+        <a href="simple.html" class="navbar-link">Simple Mode</a>
+    </nav>
 
-    <div class="container overflow-hidden">
+    <div class="content-wrapper">
+        <div class="container overflow-hidden">
         <h1>Performance Benchmark</h1>
         <p class="description">Comparing JavaScript performance against natively compiled WebAssembly (WASM) for computational-heavy tasks.</p>
         
@@ -35,6 +36,7 @@
 
         <pre id="output">System ready. Click the button above to begin.</pre>
     </div>
+</div>
 
     <script src="main.js"></script>
 </body>

@@ -25,12 +25,14 @@
     </style>
 </head>
 <body>
-    <div class="nav">
-        <a href="index.html" class="nav-link">Benchmark</a>
-        <a href="pdf_viewer.html" class="nav-link active">PDF Viewer</a>
-    </div>
+    <nav class="navbar">
+        <a href="index.html" class="navbar-link">Benchmark</a>
+        <a href="pdf_viewer.html" class="navbar-link active">PDF Viewer</a>
+        <a href="simple.html" class="navbar-link">Simple Mode</a>
+    </nav>
 
-    <div class="container" style="max-width: 1000px;">
+    <div class="content-wrapper">
+        <div class="container" style="max-width: 1000px;">
         <h1>PDF Document Viewer</h1>
         <p class="description">Upload a PDF or view the existing course materials below.</p>
         
@@ -45,6 +47,7 @@
             <iframe id="pdf-frame" src="Koss_WA.pdf"></iframe>
         </div>
     </div>
+</div>
 
     <script src="pdf_viewer.js"></script>
 </body>
