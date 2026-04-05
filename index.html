@@ -11,7 +11,8 @@
 </head>
 <body>
     <div class="nav">
-        <a href="index.html" class="nav-link active">Styled Mode</a>
+        <a href="index.html" class="nav-link active">Benchmark</a>
+        <a href="pdf_viewer.html" class="nav-link">PDF Viewer</a>
         <a href="simple.html" class="nav-link">Simple Mode</a>
     </div>
 
@@ -19,6 +20,17 @@
         <h1>Performance Benchmark</h1>
         <p class="description">Comparing JavaScript performance against natively compiled WebAssembly (WASM) for computational-heavy tasks.</p>
         
+        <div class="input-row">
+            <div class="input-group">
+                <label for="input-n">Loop Count (Sum)</label>
+                <input type="number" id="input-n" value="100000000" placeholder="e.g. 100M">
+            </div>
+            <div class="input-group">
+                <label for="input-iter">Math Iterations</label>
+                <input type="number" id="input-iter" value="5000" placeholder="e.g. 5000">
+            </div>
+        </div>
+
         <button id="run-btn" onclick="runTests()">Run Benchmark Suite</button>
 
         <pre id="output">System ready. Click the button above to begin.</pre>

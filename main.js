@@ -30,10 +30,16 @@ function sumJS(n) {
 }
 
 async function runTests() {
-    document.getElementById("output").textContent = "Running baseline tests...\n";
+    const inputN = document.getElementById("input-n");
+    const inputIter = document.getElementById("input-iter");
+
+    // Get values from inputs or use defaults
+    let n = inputN ? parseInt(inputN.value) : 100_000_000;
+    let iter = inputIter ? parseInt(inputIter.value) : 50000;
+
+    document.getElementById("output").textContent = `Running tests (n=${n.toLocaleString()}, iter=${iter.toLocaleString()})...\n\n`;
     await loadWasm();
-    let n = 100_000_000;
-    let iter = 5000;
+
     let t1 = performance.now();
     sumJS(n);
     let t2 = performance.now();

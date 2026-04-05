@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Viewer | Premium Mode</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pdf-container {
+            width: 100%;
+            height: 700px;
+            margin-top: 2rem;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .file-input {
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html" class="nav-link">Benchmark</a>
+        <a href="pdf_viewer.html" class="nav-link active">PDF Viewer</a>
+    </div>
+
+    <div class="container" style="max-width: 1000px;">
+        <h1>PDF Document Viewer</h1>
+        <p class="description">Upload a PDF or view the existing course materials below.</p>
+        
+        <div class="input-row">
+            <div class="input-group">
+                <label for="pdf-upload">Load Custom PDF</label>
+                <input type="file" id="pdf-upload" accept="application/pdf" onchange="handleFile(event)">
+            </div>
+        </div>
+
+        <div class="pdf-container">
+            <iframe id="pdf-frame" src="Koss_WA.pdf"></iframe>
+        </div>
+    </div>
+
+    <script src="pdf_viewer.js"></script>
+</body>
+</html>
